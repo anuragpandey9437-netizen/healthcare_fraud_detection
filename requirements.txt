@@ -1,0 +1,12 @@
+langchain
+langgraph
+langsmith
+psycopg2-binary
+neo4j
+pgvector
+faker
+sentence-transformers
+pandas
+pdfplumber
+langchain-openai
+langchain-community 
